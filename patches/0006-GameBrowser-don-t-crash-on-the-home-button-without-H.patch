@@ -1,4 +1,4 @@
-From 34475dccf72956e3e21f9a7a8aa16a9c28915c8f Mon Sep 17 00:00:00 2001
+From 070104cd0860eb21d8cd18bbe9ecfde811e039fb Mon Sep 17 00:00:00 2001
 From: =?UTF-8?q?John=20T=C3=B6rnblom?= <john.tornblom@gmail.com>
 Date: Sat, 7 Nov 2026 20:38:44 +0000
 Subject: [PATCH 06/12] GameBrowser: don't crash on the home button without

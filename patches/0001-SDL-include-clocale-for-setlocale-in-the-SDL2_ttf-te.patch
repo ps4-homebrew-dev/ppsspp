@@ -1,4 +1,4 @@
-From d853778904da46251f05a78c54e0a3c1fba6ed38 Mon Sep 17 00:00:00 2001
+From 39067b478a1f60120e05625159e69d790221e854 Mon Sep 17 00:00:00 2001
 From: =?UTF-8?q?John=20T=C3=B6rnblom?= <john.tornblom@gmail.com>
 Date: Tue, 20 Oct 2026 10:41:29 +0000
 Subject: [PATCH 01/12] SDL: include <clocale> for setlocale() in the SDL2_ttf

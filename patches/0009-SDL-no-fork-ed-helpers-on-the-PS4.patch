@@ -1,4 +1,4 @@
-From ee70436dd1fa6bc28b1f9105f9fc342e095bdbb7 Mon Sep 17 00:00:00 2001
+From d5cb07d7fc5007366d71e24fd77b954ca24c3df6 Mon Sep 17 00:00:00 2001
 From: =?UTF-8?q?John=20T=C3=B6rnblom?= <john.tornblom@gmail.com>
 Date: Tue, 20 Oct 2026 11:41:24 +0000
 Subject: [PATCH 09/12] SDL: no fork()ed helpers on the PS4
@@ -21,7 +21,7 @@ Claude-Session: https://claude.ai/code/session_01P3uAWaEfvY2JvhAv7RuSyc
  1 file changed, 12 insertions(+), 1 deletion(-)
 
 diff --git a/SDL/SDLMain.cpp b/SDL/SDLMain.cpp
-index 73a2e06..a2f80b7 100644
+index e24a831..10def2b 100644
 --- a/SDL/SDLMain.cpp
 +++ b/SDL/SDLMain.cpp
 @@ -521,6 +521,9 @@ void System_LaunchUrl(LaunchUrlType urlType, std::string_view url) {
